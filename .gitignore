@@ -1,0 +1,22 @@
+# Logs e saídas locais
+*.log
+*_probe*.txt
+sc_*.txt
+sc_*.ps1
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Certificados / chaves (nunca commitar)
+*.pfx
+*.pvk
+*.cer
+*.key
