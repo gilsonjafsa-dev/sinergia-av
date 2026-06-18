@@ -16,7 +16,7 @@ a **causa-raiz**, o **passo a passo** e, quando dá, um **script** que resolve.
 
 | Tópico | O que resolve | Status |
 |---|---|---|
-| [**Soundcraft Ui24R no Windows 11 — Código 52**](soundcraft-ui24r-windows11-code52/) | Driver USB sem assinatura → interface não funciona. Correção permanente + carta aberta à HARMAN. | ✅ Pronto |
+| [**Soundcraft Ui24R no Windows 11 — Código 52**](audio/soundcraft-ui24r-windows11-code52/) | Driver USB sem assinatura → interface não funciona. Correção permanente + carta aberta à HARMAN. | ✅ Pronto |
 | DaVinci Resolve | *(em breve)* | 🔜 |
 | vMix | *(em breve)* | 🔜 |
 | Captura / streaming | *(em breve)* | 🔜 |

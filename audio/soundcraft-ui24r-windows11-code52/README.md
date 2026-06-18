@@ -47,7 +47,7 @@ confiável. Por isso é mais seguro que desligar a verificação global (F7).
 
 - O binário assinado é o **driver original da HARMAN**; só uma assinatura local é adicionada.
 - Instalar um certificado próprio na Raiz Confiável é uma mudança de confiança — **revise o script antes de rodar**.
-- Use por sua conta e risco. [Licença MIT](../LICENSE).
+- Use por sua conta e risco. [Licença MIT](../../LICENSE).
 
 ---
 
