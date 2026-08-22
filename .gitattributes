@@ -1,0 +1,5 @@
+# Normaliza quebras de linha: LF no repositório, nativo no checkout
+* text=auto
+
+# Scripts PowerShell rodam melhor com CRLF no Windows
+*.ps1 text eol=crlf
